@@ -1,0 +1,5 @@
+rembg
+# Optional extras:
+# rembg[gpu]  # GPU support
+# rembg[cpu]  # CPU-only (if needed)
+pillow
